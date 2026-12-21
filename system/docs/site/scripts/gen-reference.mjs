@@ -15,7 +15,7 @@ import { dirname, resolve } from 'node:path';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const R = (p) => resolve(HERE, p);
-const REPO = 'https://github.com/humuhumu33/os-holo';
+const REPO = 'https://github.com/trinityinvestor/os-holo';
 const ADR_SRC = (f) => `${REPO}/blob/main/system/docs/adr/${f}`;
 
 const check = process.argv.includes('--check');

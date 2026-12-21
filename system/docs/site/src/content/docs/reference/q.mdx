@@ -22,7 +22,7 @@ Runs N specialist models in parallel on the **same** input, has a judge compare 
 then a synthesizer writes one new answer none of the panel produced. The lift is the
 synthesis step, so small on-device models, judged and synthesized, can beat any one
 of them. Seals a `holoq:FusionReceipt`. Source:
-[`holo-q-fuse.js`](https://github.com/humuhumu33/os-holo/blob/main/system/os/usr/lib/holo/q/holo-q-fuse.js).
+[`holo-q-fuse.js`](https://github.com/trinityinvestor/os-holo/blob/main/system/os/usr/lib/holo/q/holo-q-fuse.js).
 
 **Construct, then call:**
 
@@ -68,7 +68,7 @@ Semantic ⊕ lexical ⊕ graph-expanded search over **your own** indexed objects
 optional cited-answer synthesis. The retrieval core runs zero models and is
 deterministic; `synthesize: true` is the only step that calls one. Seals a
 `holoq:RecallReceipt`. Source:
-[`holo-q-recall.js`](https://github.com/humuhumu33/os-holo/blob/main/system/os/usr/lib/holo/q/holo-q-recall.js).
+[`holo-q-recall.js`](https://github.com/trinityinvestor/os-holo/blob/main/system/os/usr/lib/holo/q/holo-q-recall.js).
 
 ```js
 import { createRecall } from './q/holo-q-recall.js';
@@ -94,7 +94,7 @@ touching the open web.
 The software factory as one verb: a red signal (a failing check, a bug, a request)
 becomes a located target, a proposed change, a verification, a sealed receipt, and a
 learned skill. Source:
-[`holo-mind-ui.js`](https://github.com/humuhumu33/os-holo/blob/main/system/os/usr/lib/holo/holo-mind-ui.js).
+[`holo-mind-ui.js`](https://github.com/trinityinvestor/os-holo/blob/main/system/os/usr/lib/holo/holo-mind-ui.js).
 
 ```js
 await Q.factory(signal, opts);          // one-shot fix; signal is natural language
@@ -117,7 +117,7 @@ for a hands-off loop a user has explicitly armed.
 ## Q.hermes — native in-tab agent
 
 A native, serverless Hermes-compatible agent loop on the Q door
-([ADR-0100](https://github.com/humuhumu33/os-holo/blob/main/system/docs/adr/0100-holo-hermes.md)).
+([ADR-0100](https://github.com/trinityinvestor/os-holo/blob/main/system/docs/adr/0100-holo-hermes.md)).
 
 <Aside type="note" title="Status: design only">
   Q.hermes is specified but not yet implemented. The design declares the six terminal
