@@ -8,8 +8,8 @@ import { readFileSync, writeFileSync } from "node:fs";
 
 const SRC = process.argv[2] || "CHANGELOG.md";
 const OUT = process.argv[3] || "feed.xml";
-const SITE = "https://humuhumu33.github.io/os-holo";
-const REPO = "https://github.com/humuhumu33/os-holo";
+const SITE = "https://trinityinvestor.github.io/os-holo";
+const REPO = "https://github.com/trinityinvestor/os-holo";
 const SECTIONS = ["Added", "Changed", "Deprecated", "Removed", "Fixed", "Security"];
 
 const xml = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&apos;" }[c]));

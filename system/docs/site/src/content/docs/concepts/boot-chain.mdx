@@ -33,11 +33,11 @@ are reached on demand (`?boot`, `?signin`) or by the boot manager.
 
 | Stage | File | Owns |
 | --- | --- | --- |
-| **Gateway** | [`system/os/index.html`](https://github.com/humuhumu33/os-holo/blob/main/system/os/index.html) | Registers the κ Service Worker, verifies the Constitution, routes onward. |
-| **Boot (rEFInd)** | [`system/os/boot/index.html`](https://github.com/humuhumu33/os-holo/blob/main/system/os/boot/index.html) | Scans the κ-store and boots a loader after re-deriving it against the pinned manifest. |
-| **Splash (Plymouth)** | [`system/os/usr/share/frame/splash.html`](https://github.com/humuhumu33/os-holo/blob/main/system/os/usr/share/frame/splash.html) | Boot animation and progress, a faithful Plymouth-script interpreter. |
-| **Login (SDDM)** | [`system/os/usr/share/frame/login.html`](https://github.com/humuhumu33/os-holo/blob/main/system/os/usr/share/frame/login.html) | The greeter — biometric/password unlock binding a device-local key. |
-| **Shell (PrimeOS)** | [`system/os/usr/share/frame/shell.html`](https://github.com/humuhumu33/os-holo/blob/main/system/os/usr/share/frame/shell.html) | The running desktop — chrome, windows, app lifecycle, the create·play·share SDK. |
+| **Gateway** | [`system/os/index.html`](https://github.com/trinityinvestor/os-holo/blob/main/system/os/index.html) | Registers the κ Service Worker, verifies the Constitution, routes onward. |
+| **Boot (rEFInd)** | [`system/os/boot/index.html`](https://github.com/trinityinvestor/os-holo/blob/main/system/os/boot/index.html) | Scans the κ-store and boots a loader after re-deriving it against the pinned manifest. |
+| **Splash (Plymouth)** | [`system/os/usr/share/frame/splash.html`](https://github.com/trinityinvestor/os-holo/blob/main/system/os/usr/share/frame/splash.html) | Boot animation and progress, a faithful Plymouth-script interpreter. |
+| **Login (SDDM)** | [`system/os/usr/share/frame/login.html`](https://github.com/trinityinvestor/os-holo/blob/main/system/os/usr/share/frame/login.html) | The greeter — biometric/password unlock binding a device-local key. |
+| **Shell (PrimeOS)** | [`system/os/usr/share/frame/shell.html`](https://github.com/trinityinvestor/os-holo/blob/main/system/os/usr/share/frame/shell.html) | The running desktop — chrome, windows, app lifecycle, the create·play·share SDK. |
 
 ### The gateway starts everything
 
@@ -51,7 +51,7 @@ return location.replace('shell.html' + location.search + location.hash);  // def
 ### Secure Boot is κ re-derivation
 
 The boot manager pins every loader by hash in
-[`system/os/boot/boot/boot-manifest.json`](https://github.com/humuhumu33/os-holo/blob/main/system/os/boot/boot/boot-manifest.json)
+[`system/os/boot/boot/boot-manifest.json`](https://github.com/trinityinvestor/os-holo/blob/main/system/os/boot/boot/boot-manifest.json)
 and refuses any loader whose bytes do not re-derive to its pin:
 
 ```json

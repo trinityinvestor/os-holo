@@ -37,12 +37,12 @@ footer = """
 {% for release in releases -%}
     {% if release.version -%}
         {% if release.previous.version -%}
-[{{ release.version | trim_start_matches(pat="v") }}]: https://github.com/humuhumu33/os-holo/compare/{{ release.previous.version }}...{{ release.version }}
+[{{ release.version | trim_start_matches(pat="v") }}]: https://github.com/trinityinvestor/os-holo/compare/{{ release.previous.version }}...{{ release.version }}
         {% else -%}
-[{{ release.version | trim_start_matches(pat="v") }}]: https://github.com/humuhumu33/os-holo/releases/tag/{{ release.version }}
+[{{ release.version | trim_start_matches(pat="v") }}]: https://github.com/trinityinvestor/os-holo/releases/tag/{{ release.version }}
         {% endif -%}
     {% else -%}
-[unreleased]: https://github.com/humuhumu33/os-holo/commits/main
+[unreleased]: https://github.com/trinityinvestor/os-holo/commits/main
     {% endif -%}
 {% endfor %}
 """

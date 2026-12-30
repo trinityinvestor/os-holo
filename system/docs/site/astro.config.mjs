@@ -37,13 +37,13 @@ export default defineConfig({
         {
           icon: 'github',
           label: 'GitHub',
-          href: 'https://github.com/humuhumu33/os-holo',
+          href: 'https://github.com/trinityinvestor/os-holo',
         },
       ],
       tableOfContents: { minHeadingLevel: 2, maxHeadingLevel: 3 },
       // Every page links back to its source on GitHub ("Edit this page").
       editLink: {
-        baseUrl: 'https://github.com/humuhumu33/os-holo/edit/main/system/docs/site/',
+        baseUrl: 'https://github.com/trinityinvestor/os-holo/edit/main/system/docs/site/',
       },
       // Pagefind full-text search and dark mode ship by default.
       // Code blocks get copy buttons via Expressive Code by default.

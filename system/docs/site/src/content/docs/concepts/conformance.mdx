@@ -23,9 +23,9 @@ fails, the build cannot ship.
   claim against an external standard (a W3C spec, Linux FHS, a crypto vector) and
   writes a result file.
 - **Conformance row** — one entry in
-  [`system/os/etc/conformance.jsonld`](https://github.com/humuhumu33/os-holo/blob/main/system/os/etc/conformance.jsonld)
+  [`system/os/etc/conformance.jsonld`](https://github.com/trinityinvestor/os-holo/blob/main/system/os/etc/conformance.jsonld)
   pairing a claim with its witness, its authority, and whether it is `required`.
-- **Gate** — [`system/tools/gate.mjs`](https://github.com/humuhumu33/os-holo/blob/main/system/tools/gate.mjs)
+- **Gate** — [`system/tools/gate.mjs`](https://github.com/trinityinvestor/os-holo/blob/main/system/tools/gate.mjs)
   re-runs the witnesses, joins them to the catalog, emits a W3C EARL report, and
   **exits non-zero if any required row is unproven**.
 
@@ -52,7 +52,7 @@ node tools/fhs-graph-witness.mjs   # run one witness; writes tools/fhs-graph.res
 ```
 
 The gate writes a standard EARL report to
-[`system/os/etc/earl-report.jsonld`](https://github.com/humuhumu33/os-holo/blob/main/system/os/etc/earl-report.jsonld),
+[`system/os/etc/earl-report.jsonld`](https://github.com/trinityinvestor/os-holo/blob/main/system/os/etc/earl-report.jsonld),
 where each row resolves to `earl:passed` or `earl:failed` — a machine-readable
 record an agent can consume directly.
 
