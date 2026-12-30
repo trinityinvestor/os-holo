@@ -49,6 +49,7 @@ automatically from [Conventional Commits](https://www.conventionalcommits.org/) 
 
 ### Fixed
 
+- Point at hologram-compute, the engine's current name
 - Healed files get their MIME from the file ext, not the origin 404 page
 - Vendor the holospaces wasm runtime so apps boot on the deploy
 - Apply flat→FHS mapping to the app-lock fetch so apps heal by κ on static hosts
